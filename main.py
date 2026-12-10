@@ -1,11 +1,26 @@
 import asyncio, logging
 from aiogram import Bot, Dispatcher
+from config.settings import token
+from handlers.start import rt as start
+from handlers.ism import rt as ism
+from handlers.help import rt as help
+from handlers.dars import rt as dars
+
 dp = Dispatcher()
+
+
 async def main():
-    bot = Bot("")
+    bot = Bot(token)
+    dp.include_router(ism)
+    dp.include_router(start)
+    dp.include_router(help)
+    dp.include_router(dars)
     await dp.start_polling(bot)
 
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO)
     asyncio.run(main())
+
+
+
