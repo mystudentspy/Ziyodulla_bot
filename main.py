@@ -5,16 +5,23 @@ from handlers.start import rt as start
 from handlers.ism import rt as ism
 from handlers.help import rt as help
 from handlers.dars import rt as dars
-
+from handlers.reply import rt as reply
+from handlers.delete import rt as delete
+from handlers.answer_photo import rt as answer_photo
 dp = Dispatcher()
 
 
 async def main():
     bot = Bot(token)
-    dp.include_router(ism)
-    dp.include_router(start)
-    dp.include_router(help)
-    dp.include_router(dars)
+    dp.include_routers(
+        ism,
+        start,
+        help,
+        dars,
+        reply,
+        delete,
+        answer_photo
+    )
     await dp.start_polling(bot)
 
 

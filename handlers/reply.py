@@ -1,5 +1,5 @@
 from aiogram import types, filters, Router
 rt = Router()
-@rt.message(filters.Command("start"))
+@rt.message(filters.Command("reply"))
 async def start_hand(msg: types.Message):
-    await msg.answer("assalomu alaykum!")
+    await msg.reply("nima gap")
