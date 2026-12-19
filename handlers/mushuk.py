@@ -2,5 +2,5 @@ from aiogram import types, filters, Router
 rt = Router()
 @rt.message(filters.Command("mushuk"))
 async def answer_photo_hand(msg: types.Message):
-    await msg.answer_photo("https://www.google.com/imgres?q=cat%20photo&imgurl=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fthumbnails%2F063%2F229%2F109%2Fsmall%2Fblack-and-white-portrait-cool-cat-wearing-stylish-sunglasses-and-a-collar-looking-sophisticated-neutral-background-free-photo.jpg&imgrefurl=https%3A%2F%2Fwww.vecteezy.com%2Ffree-photos%2Fstylish-cat&docid=KshMYyITwPiFQM&tbnid=e0MkDUzgin6Y0M&vet=12ahUKEwjIupOe1dmYAxUGRp8JHTCuFmcQnPAOegUIogMQAA..i&w=350&h=350&hcb=2&ved=2ahUKEwjIupOe1dmYAxUGRp8JHTCuFmcQnPAOegUIogMQAA")
+    await msg.answer_photo("https://www.google.com/imgres?q=cat%20mushuk%20photo&imgurl=https%3A%2F%2Fi.redd.it%2Fn5napwf8dych1.jpg&imgrefurl=https%3A%2F%2Fwww.reddit.com%2Fr%2FUzbekistan%2Fcomments%2F1uv509n%2Fmushuk_mushuk%2F&docid=sVrYbcTlz41jXM&tbnid=AbFKXjUe71KQoM&vet=12ahUKEwjQ8ITS0d6YAxU9SfEDHZLSHE4QnPAOegUIrAEQAA..i&w=3000&h=4000&hcb=2&ved=2ahUKEwjQ8ITS0d6YAxU9SfEDHZLSHE4QnPAOegUIrAEQAA")
     await msg.reply("mana senga yoqqan umitdaman 😀")
