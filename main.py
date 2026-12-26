@@ -8,6 +8,8 @@ from handlers.dars import rt as dars
 from handlers.reply import rt as reply
 from handlers.delete import rt as delete
 from handlers.answer_photo import rt as answer_photo
+# from handlers.pinned_message import rt as pinned_message
+from handlers.jj import rt as jj
 dp = Dispatcher()
 
 
@@ -20,7 +22,8 @@ async def main():
         dars,
         reply,
         delete,
-        answer_photo
+        answer_photo,
+        jj
     )
     await dp.start_polling(bot)
 
